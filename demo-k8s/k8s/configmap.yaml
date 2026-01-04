@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: demo-k8s-config
+data:
+  # Nouveau nom de clé aligné avec le code refactoré
+  WELCOME_MSG: "Bienvenue sur l'application Spring Boot déployée via Kubernetes !"

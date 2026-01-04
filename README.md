@@ -1,14 +1,14 @@
 # TP 33 : Déploiement d'une application Spring Boot sur Kubernetes
 
-## 🎯 Objectif
+##  Objectif
 Ce projet démontre comment conteneuriser une application **Spring Boot** et l'orchestrer à l'aide de **Kubernetes (K8s)**. L'architecture repose sur un déploiement répliqué et une configuration dynamique.
 
-## ⚙️ Architecture
+##  Architecture
 - **Statut de l'App** : Un microservice simple exposant un endpoint de santé et d'information.
 - **Orchestration** : Kubernetes gère le cycle de vie des pods (2 replicas).
 - **Configuration** : `ConfigMap` utilisée pour injecter des variables d'environnement (Message de bienvenue).
 
-## 🚀 Guide Rapide
+## Guide Rapide
 
 ### 1. Build de l'Application & Image Docker
 ```bash
@@ -36,5 +36,5 @@ kubectl apply -f k8s/service.yaml
 Vérifier l'endpoint :
 `GET http://<K8S_IP>:<NODE_PORT>/api/v1/status`
 
-## 📊 Monitoring
+## Monitoring
 Utilisez `kubectl get pods` et `kubectl logs -f <pod_name>` pour observer les logs personnalisés ajoutés dans `K8sStatusController`.
